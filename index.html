@@ -385,9 +385,9 @@
 
         .work-item {
             display: grid;
-            grid-template-columns: minmax(0, 13rem) minmax(0, 1fr) auto;
-            gap: 1.25rem 2.5rem;
-            align-items: start;
+            grid-template-columns: minmax(0, 24rem) minmax(0, 1fr);
+            gap: 1.25rem 2.75rem;
+            align-items: center;
             padding-block: 2.25rem;
             border-bottom: 1px solid var(--line);
             transition: background .2s ease;
@@ -395,6 +395,17 @@
 
         .work-item {
             position: relative;
+        }
+
+        .work-item .shot {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 8 / 5;
+            object-fit: cover;
+            object-position: top;
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
         }
 
         .work-item .go::after {
@@ -432,6 +443,7 @@
         }
 
         .work-item p {
+            margin-block: 1rem 1.1rem;
             color: var(--ink-2);
             font-size: 1rem;
         }
@@ -460,7 +472,11 @@
         @media (max-width: 940px) {
             .work-item {
                 grid-template-columns: 1fr;
-                gap: .9rem;
+                gap: 1.4rem;
+            }
+
+            .work-item .shot {
+                max-width: 36rem;
             }
         }
 
@@ -989,79 +1005,91 @@
 
                 <div class="work-list">
                     <div class="work-item reveal">
+                        <img class="shot" src="images/products/matandile-games.webp"
+                            alt="Characters from the Matandile Games titles standing on a floating platform" width="1200" height="750"
+                            loading="lazy" decoding="async">
                         <div>
                             <h3>Matandile Games</h3>
                             <span class="kind">Game studio</span>
+                            <p>
+                                Our in-house studio and publishing label, where we develop original web games
+                                as internal projects — play and learning as the same activity — built to run
+                                across desktop and mobile browsers.
+                            </p>
+                            <a class="go" href="https://matandile.games" target="_blank" rel="noopener">matandile.games
+                                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M4 12L12 4M12 4H5.5M12 4v6.5" />
+                                </svg>
+                            </a>
                         </div>
-                        <p>
-                            Our in-house studio and publishing label, where we develop original web games
-                            as internal projects — play and learning as the same activity — built to run
-                            across desktop and mobile browsers.
-                        </p>
-                        <a class="go" href="https://matandile.games" target="_blank" rel="noopener">matandile.games
-                            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M4 12L12 4M12 4H5.5M12 4v6.5" />
-                            </svg>
-                        </a>
                     </div>
 
                     <div class="work-item reveal">
+                        <img class="shot" src="images/products/minimo-games.webp"
+                            alt="Minimo Games logo above artwork from four games made on the platform" width="1200" height="750"
+                            loading="lazy" decoding="async">
                         <div>
                             <h3>Minimo Games</h3>
                             <span class="kind">Engine, platform &amp; agent API</span>
+                            <p>
+                                A browser 2D game engine paired with a publishing platform, exposed to AI
+                                assistants through MCP and an OpenAPI catalog. A model can author a game, run it,
+                                iterate on it and publish it — the platform, not the prompt, is what keeps the
+                                result real.
+                            </p>
+                            <a class="go" href="https://minimo.games" target="_blank" rel="noopener">minimo.games
+                                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M4 12L12 4M12 4H5.5M12 4v6.5" />
+                                </svg>
+                            </a>
                         </div>
-                        <p>
-                            A browser 2D game engine paired with a publishing platform, exposed to AI
-                            assistants through MCP and an OpenAPI catalog. A model can author a game, run it,
-                            iterate on it and publish it — the platform, not the prompt, is what keeps the
-                            result real.
-                        </p>
-                        <a class="go" href="https://minimo.games" target="_blank" rel="noopener">minimo.games
-                            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M4 12L12 4M12 4H5.5M12 4v6.5" />
-                            </svg>
-                        </a>
                     </div>
 
                     <div class="work-item reveal">
+                        <img class="shot" src="images/products/mister-f.webp"
+                            alt="Mister F logo beside an example summary of evaluated English exercises" width="1200" height="750"
+                            loading="lazy" decoding="async">
                         <div>
                             <h3>Mister F</h3>
                             <span class="kind">Learning platform</span>
+                            <p>
+                                Our in-house platform for English practice with an AI tutor. Not a game, but the
+                                same discipline: didactics, interaction design, and content generated to be
+                                practised rather than read. In open pilot, with a full release and operations
+                                pipeline behind it.
+                            </p>
+                            <a class="go" href="https://misterf.us" target="_blank" rel="noopener">misterf.us
+                                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M4 12L12 4M12 4H5.5M12 4v6.5" />
+                                </svg>
+                            </a>
                         </div>
-                        <p>
-                            Our in-house platform for English practice with an AI tutor. Not a game, but the
-                            same discipline: didactics, interaction design, and content generated to be
-                            practised rather than read. In open pilot, with a full release and operations
-                            pipeline behind it.
-                        </p>
-                        <a class="go" href="https://misterf.us" target="_blank" rel="noopener">misterf.us
-                            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M4 12L12 4M12 4H5.5M12 4v6.5" />
-                            </svg>
-                        </a>
                     </div>
 
                     <div class="work-item reveal">
+                        <img class="shot" src="images/products/phaser-editor.webp"
+                            alt="Phaser Editor 2D showing a game scene with its outline, inspector and asset panels" width="1200" height="750"
+                            loading="lazy" decoding="async">
                         <div>
                             <h3>Phaser Editor 2D</h3>
                             <span class="kind">Game development IDE</span>
+                            <p>
+                                The commercial IDE for HTML5 game development that our founder created, sold and
+                                supported as an independent product for eight years, and has continued to lead
+                                since it became part of
+                                <a href="https://phaser.io/editor" target="_blank" rel="noopener">Phaser Studio</a>. It is where our approach to editors,
+                                plugin systems and code generation comes from.
+                            </p>
+                            <a class="go" href="https://phasereditor2d.com/" target="_blank" rel="noopener">phasereditor2d.com
+                                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M4 12L12 4M12 4H5.5M12 4v6.5" />
+                                </svg>
+                            </a>
                         </div>
-                        <p>
-                            The commercial IDE for HTML5 game development that our founder created, sold and
-                            supported as an independent product for eight years, and has continued to lead
-                            since it became part of
-                            <a href="https://phaser.io/editor" target="_blank" rel="noopener">Phaser Studio</a>. It is where our approach to editors,
-                            plugin systems and code generation comes from.
-                        </p>
-                        <a class="go" href="https://phasereditor2d.com/" target="_blank" rel="noopener">phasereditor2d.com
-                            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M4 12L12 4M12 4H5.5M12 4v6.5" />
-                            </svg>
-                        </a>
                     </div>
                 </div>
             </div>

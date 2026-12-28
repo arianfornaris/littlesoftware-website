@@ -40,7 +40,7 @@ If yes to any, **ask Arian before publishing**.
 
 ## Scope Includes Linked Sites
 
-The analyst clicks through. `misterf.us` and `minimo.matandile.games` are part
+The analyst clicks through. `misterf.us` and `minimo.games` are part
 of what gets read, even though they live in other repos. When a change here
 describes a linked product, check that the linked site actually says the same
 thing — the two must not disagree.
